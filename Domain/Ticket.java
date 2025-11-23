@@ -20,7 +20,7 @@ public class Ticket implements Serializable {
         this.seatNumber = seatNumber;//creo el objeto ticket 
     }
 
-    // Method from your diagram
+    // Method from my diagram
     public void printTicket() {
         System.out.println("TICKET");
         System.out.println("ID: " + id);
